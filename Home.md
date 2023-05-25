@@ -1,1 +1,1 @@
-* Diagrama de arquitectura
+* (Diagrama de arquitectura)[Diagrama-de-arquitectura]
